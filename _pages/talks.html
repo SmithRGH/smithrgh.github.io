@@ -8,6 +8,12 @@ author_profile: true
 {% assign talks = site.talks | sort: "date" | reverse %}
 {% assign now = site.time | date: "%Y-%m-%d" %}
 
+{% assign organized = talks | where: "kind", "organizer" %}
+{% if organized.size > 0 %}
+<h2 class="rs-cvhead">Minisymposium Organization</h2>
+{% for post in organized %}{% include rs-cvrow.html item=post %}{% endfor %}
+{% endif %}
+
 <section id="upcoming-section">
 <h2 class="rs-cvhead">Upcoming</h2>
 <div id="upcoming">

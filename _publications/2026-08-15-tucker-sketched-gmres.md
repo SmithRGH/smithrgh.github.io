@@ -1,11 +1,11 @@
 ---
 title: "Randomized Tucker-sketched GMRES"
 collection: publications
-category: preprints
+category: submitted
 permalink: /publication/tucker-sketched-gmres
 date: 2026-08-15
 venue: 'arXiv:2608.11091'
-status: 'Preprint'
+status: 'Submitted'
 arxiv_id: 'arXiv:2608.11091'
 doi: '10.48550/arXiv.2608.11091'  # the arXiv DOI; change to the journal DOI once published
 authors: 'Alberto Bucci, Martina Iannacito, Mirjeta Pasha and <span class="rs-me">Rudi Smith</span>'
@@ -17,7 +17,7 @@ demo: /publication/tucker-sketched-gmres#demo
 arxiv: 'https://arxiv.org/abs/2608.11091'
 citation: 'A. Bucci, M. Iannacito, M. Pasha and R. Smith. Randomized Tucker-sketched GMRES. arXiv:2608.11091, 2026.'
 cv_authors: 'A. Bucci, M. Iannacito, M. Pasha, and <span class="rs-me">R. Smith</span>'
-cv_status: 'Preprint.'
+cv_status: 'Submitted.'
 excerpt: 'Sketched GMRES variants with short recurrences for tensor-structured linear systems in Tucker format.'  # used for link previews and search results
 bibtex: |  # shown by the BibTeX button on the Publications page
   @MISC{BucIPS26,

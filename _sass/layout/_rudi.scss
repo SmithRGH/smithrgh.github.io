@@ -546,7 +546,7 @@ main.rs-home { margin-top: 0; }
    ========================================================================== */
 
 /* Keep the footer at the bottom of the window on short pages */
-body { min-height: 100vh; display: flex; flex-direction: column; }
+body { min-height: 100vh; display: flex; flex-direction: column; padding-bottom: 0; } /* the theme's 9em of space under its old floating footer left a white strip below ours */
 body > #main { width: 100%; flex: 1 0 auto; }
 .page__footer { flex-shrink: 0; margin-top: 3rem; }
 
@@ -658,3 +658,20 @@ button.rs-pill { font: inherit; font-weight: 600; background: none; cursor: poin
 .masthead .masthead__menu-item--lg { padding-right: 0; }
 .masthead .greedy-nav .visible-links li:first-child { font-weight: normal; }
 .masthead .masthead__menu-item--lg a { font-family: var(--rs-sans); font-weight: 500; font-size: 1em; letter-spacing: normal; }
+
+/* Sidebar on computers: it stays in view while you scroll, but it now belongs to the
+   page instead of floating over it, so the footer always starts below the photo and
+   links (before, a short page let the footer slide over Email, Google Scholar and ORCID) */
+@media (min-width: 1024px) {
+  .sidebar {
+    position: sticky;
+    top: 0;
+    bottom: auto;
+    float: left;
+    width: 15.2542372881vw; /* same width (and photo size) as before: the theme sized it by the window */
+    margin-right: -15.2542372881vw; /* takes no room from the page text, as before */
+    margin-top: -70px;      /* same starting height as before */
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+}
